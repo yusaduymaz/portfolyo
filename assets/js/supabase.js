@@ -16,8 +16,8 @@ const App = (() => {
 
     // ─── Configuration ─────────────────────────────────────
     const CONFIG = {
-        SUPABASE_URL: 'https://nwmkgoaixtdxnvobhlvi.supabase.co',
-        SUPABASE_ANON_KEY: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im53bWtnb2FpeHRkeG52b2JobHZpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzc3MTg4NzAsImV4cCI6MjA5MzI5NDg3MH0.PPguYgw2dgC7zNAl0VVa0lE15LUPDNujynu9EvFNoxA',
+        SUPABASE_URL: 'NULL',
+        SUPABASE_ANON_KEY: 'NULL',
         LOGIN_PATH: '/loginpanel/login.html',
         ADMIN_PATH: '/AdminMYD/index.html',
         STORAGE_BUCKET: 'portfolio-images',
