@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giriş Yap - Muhammed Yuşa Duymaz</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="bg-blobs">
+        <div class="blob blob--1"></div>
+        <div class="blob blob--2"></div>
+    </div>
+
+    <div class="container">
+        <div class="glass-card login-container">
+            <!-- Login Form -->
+            <div class="form-box login">
+                <div class="form-content">
+                    <h2>Tekrar Hoşgeldiniz</h2>
+                    <p class="subtitle">Admin paneline giriş yapın</p>
+
+                    <!-- Error Message -->
+                    <div class="login-error" id="loginError" role="alert" aria-live="polite">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span id="loginErrorText"></span>
+                    </div>
+
+                    <form id="loginForm" class="form">
+                        <div class="input-group">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="loginEmail" placeholder="E-posta Adresi" required
+                                autocomplete="email">
+                        </div>
+
+                        <div class="input-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="loginPassword" placeholder="Şifre" required
+                                autocomplete="current-password">
+                        </div>
+
+                        <div class="form-options">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="rememberMe">
+                                <span class="checkmark"></span>
+                                Beni Hatırla
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-primary" id="loginSubmitBtn">
+                            <span class="btn-text">Giriş Yap</span>
+                            <span class="btn-loader" aria-hidden="true">
+                                <i class="fas fa-circle-notch fa-spin"></i>
+                            </span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <a href="../index.html" class="back-link">
+            <i class="fas fa-arrow-left"></i> Ana Sayfaya Dön
+        </a>
+    </div>
+
+    <!-- Supabase SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Shared Supabase Client -->
+    <script src="../assets/js/supabase.js"></script>
+
+    <!-- Login Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
